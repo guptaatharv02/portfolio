@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atharv Gupta | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Atharv Gupta | Portfolio</h1>
+    <nav>
+      <a href="index.html">About Me</a>
+      <a href="work.html" class="current">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>My Work</h2>
+    <p>This semester I used code to make three different things: a piece of generative art, a song, and data visualizations. Each one below is the real project, with a short note about what you're looking at.</p>
+
+    <!-- ========== 1. GENERATIVE ART ========== -->
+    <section class="project">
+      <h3>Generative Art: Image</h3>
+
+      <iframe class="embed"
+              src="https://editor.p5js.org/gupta.atharv02/full/W9IOc5qbL"
+              title="Generative art sketch by Atharv Gupta">
+      </iframe>
+
+      <p><a href="https://editor.p5js.org/gupta.atharv02/sketches/W9IOc5qbL" target="_blank" rel="noopener">Open the sketch in the p5.js editor</a></p>
+
+      <p class="caption">
+        This p5.js sketch draws dozens of wavy rings that spread outward from a small glowing gold center,
+        like ripples in water or the growth rings of a tree. The rings are slightly wobbly
+        and drawn in soft pink, lavender, and blue, and they fade from bright white in the middle to the
+        dark starry background at the edge. I found it interesting how a tiny bit of randomness in each ring
+        makes the whole shape look organic instead of like perfect circles.
+      </p>
+
+      <figure>
+        <img src="images/generative_art.png"
+             alt="Generative artwork: many thin, wavy concentric rings in pastel pink, lavender, and light blue spread out from a small glowing gold point near the center. The rings fill a large rounded blob that is bright white in the middle and fades to gray at its edges, set against a dark navy background with faint specks like stars.">
+        <figcaption>A still image of the sketch, in case the embed above doesn't load.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== 2. STRUDEL SONG ========== -->
+    <section class="project">
+      <h3>Strudel Song: Hip-Hop Loop (Revised)</h3>
+
+      <iframe class="embed"
+              src="https://strudel.cc/#Ly8gRFJVTSBUUkFDSwokOiBzb3VuZCgiPGJkIH4gc2QgfiBiZCB%2BIHNkIGJkPiA8YmQgYmQgc2QgfiBiZCB%2BIHNkIH4%2BIikKICAuZ2FpbigwLjkpCgovLyBISS1IQVQgVFJBQ0sKJDogc291bmQoImhoKjgiKQogIC5nYWluKCI8MC40IDAuNj4iKQoKLy8gTUVMT0RZIFRSQUNLCiQ6IG5vdGUoImM0IH4gZWI0IFtnNCBiYjRdIH4gPGY0IGc0PiBlYjQgfiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC43KQogIC5zbG93KDIpCg%3D%3D"
+              title="Strudel song by Atharv Gupta"
+              allow="autoplay">
+      </iframe>
+
+      <p><a href="https://strudel.cc/#Ly8gRFJVTSBUUkFDSwokOiBzb3VuZCgiPGJkIH4gc2QgfiBiZCB%2BIHNkIGJkPiA8YmQgYmQgc2QgfiBiZCB%2BIHNkIH4%2BIikKICAuZ2FpbigwLjkpCgovLyBISS1IQVQgVFJBQ0sKJDogc291bmQoImhoKjgiKQogIC5nYWluKCI8MC40IDAuNj4iKQoKLy8gTUVMT0RZIFRSQUNLCiQ6IG5vdGUoImM0IH4gZWI0IFtnNCBiYjRdIH4gPGY0IGc0PiBlYjQgfiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC43KQogIC5zbG93KDIpCg%3D%3D" target="_blank" rel="noopener">Open the song in Strudel</a> (click the play button to listen)</p>
+
+      <p class="caption">
+        This is a hip-hop style beat built from three labeled tracks: a kick-and-snare drum pattern,
+        a steady hi-hat, and a slow piano melody. My roommate listened to my first version and said
+        it got repetitive, so I used <code>&lt; &gt;</code> to make the drums and melody alternate between
+        cycles. I learned that small changes from one loop to the next keep a song interesting
+        without losing its groove.
+      </p>
+    </section>
+
+    <!-- ========== 3. R DATA VISUALIZATIONS ========== -->
+    <section class="project">
+      <h3>Data Visualization in R: Rating <em>The Office</em></h3>
+
+      <p class="caption">
+        For this project I used R to explore episode data for <em>The Office</em> from TVmaze, including
+        each episode's rating and summary. I made three charts to answer simple questions: how good
+        are most episodes, did the show change over time, and which characters the episodes are about.
+        The most interesting part was turning plain text summaries into numbers I could count.
+      </p>
+
+      <figure>
+        <img src="images/01_episode_ratings.png"
+             alt="Histogram of TVmaze ratings for episodes of The Office. Nearly all episodes are rated between 6.5 and 9.5 out of 10. The tallest bar is between 8 and 8.5 with about 82 episodes, and very few episodes fall below 7 or above 9.">
+        <figcaption><strong>Most Office Episodes Are Rated Near 8.</strong> A histogram of every episode's rating. The ratings are bunched tightly together, so the show is very consistent: almost no episodes score below 7.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/02_ratings_over_time.png"
+             alt="Line chart of TVmaze rating for about 200 episodes of The Office in the order they aired. Ratings stay around 8 to 8.5 for the first 150 episodes, dip to between 7 and 7.5 in the later seasons, then jump back up above 9 for the final few episodes.">
+        <figcaption><strong>The Office Ratings Vary Across the Series.</strong> Ratings for each episode in airing order. The show stays strong for most of its run, dips in the later seasons, and then climbs back up for the finale.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/03_summary_words.png"
+             alt="Bar chart of how many episode summaries mention each of four main characters. Michael appears in about 114 summaries, almost twice as many as Jim with about 60, Dwight with about 59, and Pam with about 55.">
+        <figcaption><strong>How Often Characters Appear in Episode Summaries.</strong> I searched each episode summary for character names. Michael is mentioned in almost twice as many summaries as Jim, Dwight, or Pam, even though he leaves before the show ends.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== REFLECTION ========== -->
+    <section class="project">
+      <h3>Reflection</h3>
+      <p>
+        Looking at these projects together, the connection I see is that each one starts with a small
+        set of rules written in code and turns them into something you can see or hear. In Strudel a
+        single line like <code>hh*8</code> becomes a rhythm, and in R a few lines turn hundreds of
+        episode ratings into a picture of a whole TV series. The biggest skill I built this semester
+        was revising: getting feedback, changing one thing, and checking the result again, whether that
+        meant making a beat less repetitive or fixing a chart so its message was clear. Next, I'd like
+        to try combining these ideas, for example by using real data to drive a song or a piece of art.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Atharv Gupta · <a href="index.html">About Me</a></p>
+  </footer>
+
+</body>
+</html>

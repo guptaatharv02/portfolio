@@ -1,0 +1,125 @@
+/* ===== Shared stylesheet for every page of the portfolio ===== */
+
+/* Palette: change these five values to restyle the whole site */
+:root {
+  --bg: #f7f4ef;        /* page background */
+  --surface: #ffffff;   /* cards */
+  --text: #1f2430;      /* main text */
+  --muted: #5b6270;     /* captions */
+  --accent: #2f6f6a;    /* links, headings, nav */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ----- Header + navigation (same on both pages) ----- */
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+nav { margin-top: 0.75rem; }
+
+nav a {
+  color: #fff;
+  font-family: Helvetica, Arial, sans-serif;
+  text-decoration: none;
+  margin: 0 0.75rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.current { border-bottom-color: #fff; }
+
+/* ----- Main content column ----- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+h2, h3 {
+  font-family: Helvetica, Arial, sans-serif;
+  color: var(--accent);
+}
+
+a { color: var(--accent); }
+
+/* ----- Project cards ----- */
+.project {
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.project h3 { margin-top: 0; }
+
+.caption { color: var(--muted); }
+
+code {
+  background: #eef3f2;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+/* Embeds (p5.js sketch, Strudel song) */
+.embed {
+  width: 100%;
+  height: 450px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+}
+
+/* R visualizations */
+figure { margin: 1.5rem 0; }
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+figcaption {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+/* About Me photo (optional) */
+.profile-photo {
+  width: 180px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+/* ----- Footer ----- */
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 1.5rem;
+}
